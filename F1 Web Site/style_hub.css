@@ -1,0 +1,108 @@
+body {
+  background-color: rgb(20, 20, 20);
+}
+h1 {
+  text-shadow:-1px -1px 0 rgb(255, 255, 255),
+     1px -1px 0 rgb(255, 255, 255),
+    -1px  1px 0 rgb(255, 255, 255),
+     1px  1px 0 rgb(255, 255, 255);
+  font-family: 'Poppins', sans-serif;
+  font-size: 100px;
+  font-weight: 700;
+  color: rgb(230, 20, 43);
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+.cards-container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.linup {
+  background-color: rgb(230, 20, 43);
+  width: 260px;
+  height: 420px;
+  padding: 24px;
+  border-radius: 16px;
+  border: 2px solid white;
+  color: rgb(255, 255, 255);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  display: block;
+  margin-top: 25px;
+}
+
+.circuits {
+  width: 260px;
+  height: 420px;
+  padding: 24px;
+  background-color: rgb(230, 20, 43);
+  border-radius: 16px;
+  border: 2px solid white;
+  color: rgb(255, 255, 255);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  display: block;
+  margin-top: 25px;
+}
+.teams {
+  width: 260px;
+  height: 420px;
+  padding: 24px;
+  background-color: rgb(230, 20, 43); 
+  border-radius: 16px;
+  border: 2px solid white;
+  color: rgb(255, 255, 255);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  display: block;
+  margin-top: 25px;
+}
+
+.linup img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.circuits img {
+  height: 325px;
+  width: auto;
+  margin-left: -22px;
+  border-radius: 12px;
+}
+.teams img {
+  height: 325px;
+  width: auto;
+  margin-left: 25px;
+  border-radius: 12px;
+}
+.circuits h2 {
+    text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 18px;
+  margin-bottom: auto;
+}
+.linup h2 { 
+    text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 13px;
+  margin-bottom: auto;
+}
+.teams h2 { 
+    text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: auto;
+}
+
+.linup:hover,
+.circuits:hover,
+.teams:hover {
+  transform: translateY(-5px);
+}

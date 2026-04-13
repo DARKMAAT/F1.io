@@ -1,0 +1,428 @@
+body {
+    background-color: rgb(20, 20, 20);
+}
+
+details > summary {
+    list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+    display: none;
+}
+
+h1 {
+    text-shadow:-1px -1px 0 rgb(255, 255, 255),
+     1px -1px 0 rgb(255, 255, 255),
+    -1px  1px 0 rgb(255, 255, 255),
+     1px  1px 0 rgb(255, 255, 255);
+  font-family: 'Poppins', sans-serif;
+  font-size: 100px;
+  font-weight: 700;
+  color: rgb(255, 0, 0);
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+.ferrari {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(220, 0, 0);
+    img{
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.redbull {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 32, 91);
+}
+.redbull img {
+    display: block;
+    margin-left: -25px;
+    margin-right: auto;
+    width: auto;
+    height: 250px;
+    border-radius: 12px;
+}
+.redbull h2{ 
+    text-align: center;
+    font-size: 24px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.redbull p{
+    text-align: center;
+    font-size: 15px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.mercedes {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 210, 190);
+}
+.mercedes img {
+    display: block;
+    margin-left: -124px;
+    margin-right: auto;
+    width: auto;
+    height: 250px;
+    border-radius: 12px;
+}
+.mercedes h2{ 
+    text-align: center;
+    font-size: 24px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.mercedes p{
+    text-align: center;
+    font-size: 15px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.mclaren {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(255, 102, 0);
+}
+.mclaren img {
+    display: block;
+    margin-left: -20px;
+    margin-right: auto;
+    width: auto;
+    height: 250px;
+    border-radius: 12px;
+}
+.mclaren h2{ 
+    text-align: center;
+    font-size: 24px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.mclaren p{
+    text-align: center;
+    font-size: 15px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.williams {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 160, 222);
+}
+.williams img {
+    display: block;
+    margin-left: -275px;
+    margin-right: auto;
+    width: 750;
+    height: 250px;
+    border-radius: 12px;
+}
+.williams h2{ 
+    text-align: center;
+    font-size: 24px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.williams p{
+    text-align: center;
+    font-size: 15px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.racingbull {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(108, 152, 255);
+}
+.racingbull img {
+    display: block;
+    margin-left: -3px;
+    margin-right: auto;
+    width: 200px;
+    height: 250px;
+    border-radius: 12px;
+}
+.racingbull h2{ 
+    text-align: center;
+    font-size: 24px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.racingbull p{
+    text-align: center;
+    font-size: 15px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.aston {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 36, 32);
+}
+.aston img {
+    display: block;
+    margin-left: 0px;
+    margin-right: auto;
+    width: 200px;
+    height: 250px;
+    border-radius: 12px;
+}
+.aston h2{ 
+    text-align: center;
+    font-size: 24px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.aston p{
+    text-align: center;
+    font-size: 15px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.audi {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(158, 160, 161);
+}
+.audi img {
+    display: block;
+    margin-left: 0px;
+    margin-right: auto;
+    width: 200px;
+    height: 250px;
+    border-radius: 12px;
+}
+.audi h2{ 
+    text-align: center;
+    font-size: 24px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.audi                                    p{
+    text-align: center;
+    font-size: 15px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.alpine {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 275px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(2, 25, 43);
+}
+.alpine img {
+    display: block;
+    margin-left: 0px;
+    margin-right: auto;
+    width: 200px;
+    height: 250px;
+    border-radius: 12px;
+}
+.alpine h2{ 
+    text-align: center;
+    font-size: 24px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.alpine p{
+    text-align: center;
+    font-size: 15px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.cadillac {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 0, 0);
+}
+.cadillac img {
+    display: block;
+    margin-left: 0px;
+    margin-right: auto;
+    width: 200px;
+    height: 250px;
+    border-radius: 12px;
+}
+.cadillac h2{ 
+    text-align: center;
+    font-size: 24px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.cadillac p{
+    text-align: center;
+    font-size: 15px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.haas {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(230, 0, 43);
+}
+.haas img {
+    display: block;
+    margin-left: 0px;
+    margin-right: auto;
+    width: 200px;
+    height: 250px;
+    border-radius: 12px;
+}
+.haas h2{ 
+    text-align: center;
+    font-size: 24px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.haas p{
+    text-align: center;
+    font-size: 15px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+footer {
+    display: inline-block;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 450px;
+  margin-left: -1000px;
+  text-align: left;
+  text-decoration-color: black;
+  background-color: rgb(230, 20, 43);
+  border-radius: 12px;
+}
+footer a {
+    color: black;
+  font-size: 20px;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  padding: 10px 16px;
+  border-radius: 12px;
+}
+footer a:hover {
+  background-color: rgb(230, 20, 43);
+}
+.ferrari:hover {
+  transform: translateY(-5px);
+}
+.redbull:hover {
+  transform: translateY(-5px);
+}
+.haas:hover {
+  transform: translateY(-5px);
+}
+.mclaren:hover {
+  transform: translateY(-5px);
+}
+.audi:hover {
+  transform: translateY(-5px);
+}
+.racingbull:hover {
+  transform: translateY(-5px);
+}   
+.alpine:hover {
+  transform: translateY(-5px);
+}
+.aston:hover {
+  transform: translateY(-5px);
+}
+.cadillac:hover {
+  transform: translateY(-5px);
+}
+.mercedes:hover {
+  transform: translateY(-5px);
+}
+.williams:hover {
+  transform: translateY(-5px);
+}

@@ -1,0 +1,110 @@
+body {
+    background-color: rgb(20, 20, 20);
+}
+
+details > summary {
+    list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+    display: none;
+}
+
+h1 {
+    text-shadow:-1px -1px 0 rgb(255, 255, 255),
+     1px -1px 0 rgb(255, 255, 255),
+    -1px  1px 0 rgb(255, 255, 255),
+     1px  1px 0 rgb(255, 255, 255);
+  font-family: 'Poppins', sans-serif;
+  font-size: 100px;
+  font-weight: 700;
+  color: rgb(255, 0, 0);
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  margin-top: 20px;
+  color: rgb(220, 0, 0);
+}
+
+.map-container {
+  position: relative;
+  width: 900px;
+  margin: 40px auto;
+}
+
+.map-container img {
+  width: 100%;
+  display: block;
+  border-radius: 15px;
+}
+.point {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: rgb(220, 0, 0);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.point:hover {
+  transform: translate(-50%, -50%) scale(1.6);
+  box-shadow: 0 0 20px rgba(220, 0, 0, 0.9);
+}
+
+.monaco { top: 34%; left: 47%; }
+.monza  { top: 33%; left: 48%; }
+.spa   { top: 30%; left: 47%; }
+.australie   { top: 75.5%; left: 95%; }
+.suzuka   { top: 38.5%; left: 92.5%; }
+.chine   { top: 40%; left: 88%; }
+.austin   { top: 41%; left: 9.5%; }
+.lasvegas   { top: 37.5%; left: 4%; }
+.barcelone   { top: 34.75%; left: 45%; }
+.madrid   { top: 35.5%; left: 43.5%; }
+.miami   { top: 43%; left: 15.5%; }
+.silverstone   { top: 29.25%; left: 44.5%; }
+.abu-dhabi   { top: 43.25%; left: 64.25%; }
+.bahrein   { top: 42.5%; left: 63%; }
+.canada   { top: 32.5%; left: 20%; }
+.autriche   { top: 31.5%; left: 49.75%; }
+.hongrie   { top: 31.75%; left: 51.5%; }
+.hollande   { top: 29%; left: 46.75%; }
+.azerbaidjan   { top: 35.25%; left: 61.5%; }
+.singapour   { top: 55%; left: 83%; }
+.mexique   { top: 46%; left: 8.5%; }
+.bresil   { top: 67%; left: 29%; }
+.qatar   { top: 43%; left: 63.5%; }
+
+
+
+footer {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  background: rgb(230, 20, 43);
+  border: 2px solid #fff;
+  border-radius: 12px;
+  padding: 8px 14px;
+  font-family: 'Poppins', sans-serif;
+w  transition: transform 0.3s;
+}
+
+footer a {
+  color: #fff;
+  font-size: 16px;
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  display: inline-block;
+}
+
+footer:hover {
+  transform: scale(1.12);
+}

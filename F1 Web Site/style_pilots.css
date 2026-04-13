@@ -1,0 +1,780 @@
+body {
+    details > summary {
+    list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+    display: none;
+}
+    background-color: rgb(20, 20, 20);
+}
+
+h1 {
+    text-shadow:-1px -1px 0 rgb(255, 255, 255),
+     1px -1px 0 rgb(255, 255, 255),
+    -1px  1px 0 rgb(255, 255, 255),
+     1px  1px 0 rgb(255, 255, 255);
+  font-family: 'Poppins', sans-serif;
+  font-size: 100px;
+  font-weight: 700;
+  color: rgb(255, 0, 0);
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.max {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 32, 91);
+    img{
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.isack {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 32, 91);
+}
+    img {
+    width: auto;
+    height: 250px;
+    border-radius: 12px;
+}
+    h2 { 
+    text-align: center;
+    font-size: 24px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+    p {
+    text-align: center;
+    font-size: 15px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+ .charles {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(255, 0, 0);
+    img{
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.lewis {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(255, 0, 0);
+    img{
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.oscar {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(255, 102, 0);
+    img{
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.lando {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(255, 102, 0);
+    img{
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.kimi {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+    display: inline-block;
+    background-color: rgb(0, 210, 190);
+    img{
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.george {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 210, 190);
+    img{
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.arvid {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(108, 152, 255);
+    img{
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.liam {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(108, 152, 255);
+    img{
+        width: 180px;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.lance {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 36, 32);
+    img{
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.fernando {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 36, 32);
+    img{
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.alex {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 160, 222);
+    img{
+        display: block;
+        margin-left: -4px;
+        margin-right: auto;
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.carlos {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 160, 222);
+    img{
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.pierre {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(2, 25, 43);
+}
+
+.pierre img {
+    display: block;
+    margin-left: -8px;
+    margin-right: auto;
+    width: auto;
+    height: 250px;
+    border-radius: 12px;
+}
+
+.pierre h2 {
+    text-align: center;
+    font-size: 24px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+
+.pierre p {
+    text-align: center;
+    font-size: 15px;
+    font-family: 'orbitron', Gadget, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.franco {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(2, 25, 43);
+    img{
+        display: block;
+        margin-left: 13px;
+        margin-right: auto;
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.valterri {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 0, 0);
+    img{
+        display: block;
+        margin-left: 24px;
+        margin-right: auto;
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.sergio {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(0, 0, 0);
+    img{
+        display: block;
+        margin-left: 7px;
+        margin-right: auto;
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.esteban {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(230, 0, 43);
+    img{
+        display: block;
+        margin-left: 17px;
+        margin-right: auto;
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.oliver {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(230, 0, 43);
+    img{
+        display: block;
+        margin-left: 7px;
+        margin-right: auto;
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.gabriel {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 440px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(158, 160, 161);
+    img{
+        display: block;
+        margin-left: 7px;
+        margin-right: auto;
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+.nico {
+    border-radius: 12px;
+    vertical-align: top;
+    width: 200px;
+    padding: 16px;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    margin-right: auto;
+    border-style: groove;
+    display: inline-block;
+    background-color: rgb(158, 160, 161);
+    img{
+        display: block;
+        margin-left: 7px;
+        margin-right: auto;
+        width: auto;
+        height: 250px;
+        border-radius: 12px;
+    }
+    h2{ 
+        text-align: center;
+        font-size: 24px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+    p{
+        text-align: center;
+        font-size: 15px;
+        font-family: 'orbitron', Gadget, sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+footer {
+    display: inline-block;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 450px;
+  margin-left: -1000px;
+  text-align: left;
+  text-decoration-color: black;
+  background-color: rgb(230, 20, 43);
+  border-radius: 12px;
+}
+footer a {
+    color: black;
+  font-size: 20px;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  padding: 10px 16px;
+  border-radius: 12px;
+}
+footer a:hover {
+  background-color: rgb(230, 20, 43);
+}
+.max:hover {
+  transform: translateY(-5px);
+}
+.isack:hover {
+  transform: translateY(-5px);
+}
+.charles:hover {
+  transform: translateY(-5px);
+}
+.lewis:hover {
+  transform: translateY(-5px);
+}
+.oscar:hover {
+  transform: translateY(-5px);
+}
+.lando:hover {
+  transform: translateY(-5px);
+}   
+.kimi:hover {
+  transform: translateY(-5px);
+}
+.george:hover {
+  transform: translateY(-5px);
+}
+.arvid:hover {
+  transform: translateY(-5px);
+}
+.liam:hover {
+  transform: translateY(-5px);
+}
+.lance:hover {
+  transform: translateY(-5px);
+}
+.fernando:hover {
+  transform: translateY(-5px);
+}
+.alex:hover {
+  transform: translateY(-5px);
+}
+.carlos:hover {
+  transform: translateY(-5px);
+}
+.pierre:hover {
+  transform: translateY(-5px);
+}
+.franco:hover {
+  transform: translateY(-5px);
+}
+.valterri:hover {
+  transform: translateY(-5px);
+}
+.sergio:hover {
+  transform: translateY(-5px);
+}
+.esteban:hover {
+  transform: translateY(-5px);
+}
+.oliver:hover {
+  transform: translateY(-5px);
+}
+.gabriel:hover {
+  transform: translateY(-5px);
+}
+.nico:hover {
+  transform: translateY(-5px);
+}
