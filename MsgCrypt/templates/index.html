@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Messagerie</title>
+</head>
+<body>
+
+<h1>💬 Messagerie</h1>
+
+<form method="POST" action="/send">
+    <input name="message" placeholder="Écris un message">
+    <button>Envoyer</button>
+</form>
+
+<hr>
+
+{% for m in messages %}
+    <p>📩 {{ m.text }}</p>
+{% endfor %}
+
+</body>
+</html>
